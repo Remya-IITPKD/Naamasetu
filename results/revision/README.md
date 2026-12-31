@@ -15,6 +15,6 @@
 | [`cultural_names/`](cultural_names/README.md) | What does the pipeline do with festivals, foods and art forms? | Appendix B |
 | [`controlled_3seed/`](controlled_3seed/README.md), [`external_tests/`](external_tests/README.md) | The same NER runs in exact-match F1 | – |
 
-**Who annotated what.** The 900 pairs were pre-annotated by an LLM (Claude Opus 5.5), and the links were then verified manually, one person per language. The verified links are in `alignment_accuracy/verified/`. In addition, all 100 Telugu pairs and parts of 16 Kannada and 8 Gujarati pairs were annotated manually from scratch (`manual_*.jsonl`); Table 3 of the paper uses these where they exist and the LLM labels elsewhere.
+**Who annotated what.** The 900 pairs were pre-annotated by an LLM (Claude Opus 5.5), and the links were then verified manually, one person per language. Entity tags were not verified manually. The verified links are in `alignment_accuracy/verified/`. In addition, all 100 Telugu pairs and parts of 16 Kannada and 8 Gujarati pairs were annotated manually from scratch (`manual_*.jsonl`); Table 3 of the paper uses these where they exist and the LLM labels elsewhere.
 
 See also [`docs/INTENDED_USE.md`](../../docs/INTENDED_USE.md) and [`data/revision/`](../../data/revision/README.md).

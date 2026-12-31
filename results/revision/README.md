@@ -3,12 +3,18 @@
 | Folder | Question it answers | In the paper |
 |---|---|---|
 | [`word_level/`](word_level/README.md) | Does the corpus help NER with 500, 1,000 or all Naamapadam sentences, and on other test sets? | Section 5.3, Appendix E |
+| [`alignment_accuracy/`](alignment_accuracy/README.md) | Are the links and the projected labels correct? | Sections 5.2 and 5.4, Appendix D |
+| [`alignment_accuracy/tuning/`](alignment_accuracy/tuning/README.md) | Which signals help when all are tuned equally? Do manual labels agree? | Table 3, Appendix D |
+| [`ablation/`](ablation/README.md) | How sensitive is Algorithm 1 to its initial parameters? | Appendix D |
 | [`corpus_comparison/`](corpus_comparison/README.md) | How does the corpus compare with Naamapadam and with translated corpora in size, names and culture-specific entities? | Section 5.2, Appendices B and C |
 | [`error_types/`](error_types/README.md) | Which errors do the NER models make? | Section 5.4, Appendix G |
 | [`self_training/`](self_training/README.md) | Is the effect due to the text, the labels, or any extra corpus? | Appendices C and E |
+| [`pair_quality/`](pair_quality/README.md) | How good are the sentence pairs and labels at different thresholds? | Appendix B |
 | [`sentence_encoders/`](sentence_encoders/README.md) | How well do the sentence encoders work in each language? | Appendix B |
 | [`entity_coverage/`](entity_coverage/README.md) | Which corpora contain the names found in other test sets? | Appendix B |
 | [`cultural_names/`](cultural_names/README.md) | What does the pipeline do with festivals, foods and art forms? | Appendix B |
 | [`controlled_3seed/`](controlled_3seed/README.md), [`external_tests/`](external_tests/README.md) | The same NER runs in exact-match F1 | – |
+
+**Who annotated what.** The 900-pair alignment reference was labelled by an LLM (Claude Opus 5.5). Manual labels exist for all 100 Telugu pairs and for parts of 16 Kannada and 8 Gujarati pairs, in separate `manual_*.jsonl` files. `alignment_accuracy/edited_sheets/` is a later copy of the LLM labels with 29 rows of links edited by hand. All other LLM labels are unchecked.
 
 See also [`docs/INTENDED_USE.md`](../../docs/INTENDED_USE.md) and [`data/revision/`](../../data/revision/README.md).

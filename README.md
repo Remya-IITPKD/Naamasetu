@@ -130,8 +130,9 @@ so the projection stage (`slurm/project.slurm`) can start from them after
 | Augmented (gold + silver) | `slurm/train.slurm` with `SETTING=augmented`, `MODEL=mbert` / `xlmr` | `runs/*/augmented/*/seed42/` |
 | Test evaluation | `scripts/06_evaluate.py --save-predictions` on each dev-selected `final_model` | metrics + predictions |
 | Table | `python scripts/07_aggregate_results.py --metric test_type_f1` | `results/main_table_type.{md,tex}` |
+| 500 or 1,000 Naamapadam sentences, with and without Naamasetu | `sbatch --export=ALL,TGT_LANG=mr,MODEL=mbert,N=500 slurm/low_data.slurm` | `runs/low_data/`; reported scores: [`results/revision/word_level/`](results/revision/word_level/README.md) |
 
-All numbers are **F1 on the Naamapadam gold test sets**; the paper's tables use the type-level metric (see `docs/REPRODUCIBILITY.md`). The learning rate is selected **on dev only**; the test set is used once. Each configuration was trained with one seed (42).
+All numbers are **F1 on the Naamapadam gold test sets**; the paper's tables use the type-level metric (see `docs/REPRODUCIBILITY.md`). The learning rate is selected **on dev only**; the test set is used once. Each configuration was trained with one seed (42), except in `results/revision/`, which uses three seeds.
 
 ## Results
 

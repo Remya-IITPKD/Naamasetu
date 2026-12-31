@@ -61,6 +61,8 @@ The files also hold exact-match F1 (`span_f1_*`).
 | Tamil | 77.56 | 77.33 | -0.22 [-1.38, +0.91] | 78.23 | 78.83 | +0.60 [-0.46, +1.68] |
 | **Average** | 75.76 | 75.76 | 0.00 | 80.11 | 79.50 | -0.61 |
 
+Pooled over all nine test sets (XLM-R, three seeds): 82.33 with Naamapadam only and 81.65 with Naamasetu added, a difference of -0.69† [-1.00, -0.38].
+
 XLM-R with 5,000 and 10,000 sentences is in `scores.jsonl` (average differences +0.48, -0.34).
 
 ## Trained on one corpus, tested on held-out Naamasetu text

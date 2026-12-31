@@ -5,6 +5,7 @@
 | `corpora.jsonl` | per language: size of every corpus (`full`; `distinct_pairs` counts a name once per class, `new_pairs` = names of Naamasetu not in that corpus) and distinct names and test-name coverage at the same number of sentences (`equal`, [distinct names, % of Naamapadam test names covered]) |
 | `culture_equal_size.jsonl` | Naamasetu (`ours`), SampurNER (`samp`) and Naamapadam (`naam`) at the same number `k` of sentences with an entity. Each list: names per sentence, distinct names, % of test names covered, distinct culture-specific persons, places, concepts |
 | `wikipedia_vs_translation.jsonl` | the same English sentences paired with the Wikipedia sentence (`ns`) or its IndicTrans2 translation (`mt`) |
+| `wikipedia_vs_translation_names.csv` | for the same sentences: distinct names, and the share of distinct Naamapadam test names found (Table 11 of the paper) |
 | `recount_wikidata_names_only.jsonl` | the last two files again, without the names taken from Wikipedia page titles |
 | `wikidata_cultural_entities.tsv` | the 4,124 Indian cultural entities from Wikidata and their 11,931 Indic names used for the counts |
 
@@ -58,3 +59,17 @@ Distinct persons / places / concepts in the Indic text.
 | Punjabi | 50,000 | 151 / 13 / 77 | 122 / 8 / 55 |
 | Telugu | 50,000 | 122 / 20 / 49 | 97 / 18 / 32 |
 | Tamil | 50,000 | 191 / 46 / 104 | 120 / 20 / 65 |
+
+Distinct names in the projected labels, and share of the distinct names of the Naamapadam test set that occur among them (%).
+
+| Language | Pairs | Names, Wikipedia | Names, IndicTrans2 | Covered, Wikipedia | Covered, IndicTrans2 |
+|---|---|---|---|---|---|
+| Malayalam | 50,000 | 41,383 | 41,437 | 22.0 | 20.5 |
+| Assamese | 1,332 | 1,194 | 1,192 | 0.0 | 4.3 |
+| Marathi | 50,000 | 31,884 | 32,563 | 29.0 | 28.3 |
+| Odia | 22,698 | 16,987 | 13,049 | 27.0 | 24.2 |
+| Gujarati | 50,000 | 41,884 | 39,322 | 28.7 | 27.8 |
+| Kannada | 50,000 | 31,171 | 28,285 | 26.9 | 25.9 |
+| Punjabi | 50,000 | 37,722 | 34,839 | 38.9 | 35.5 |
+| Telugu | 50,000 | 43,957 | 41,498 | 33.9 | 31.4 |
+| Tamil | 50,000 | 43,078 | 39,862 | 24.1 | 22.7 |

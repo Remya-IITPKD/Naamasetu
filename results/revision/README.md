@@ -1,8 +1,10 @@
 # Results added for the revision
 
+[`PAPER_TABLES.md`](PAPER_TABLES.md) lists the file behind each table of the paper.
+
 | Folder | Question it answers | In the paper |
 |---|---|---|
-| [`word_level/`](word_level/README.md) | Does the corpus help NER with 500, 1,000 or all Naamapadam sentences, and on other test sets? | Section 5.3, Appendix E |
+| [`word_level/`](word_level/README.md) | Does the corpus help NER with 500, 1,000 or all Naamapadam sentences, and on other test sets? | Section 5.3, Appendices E, G and H |
 | [`alignment_accuracy/`](alignment_accuracy/README.md) | Are the links and the projected labels correct? | Sections 5.2 and 5.4, Appendix D |
 | [`alignment_accuracy/tuning/`](alignment_accuracy/tuning/README.md) | Which signals help when all are tuned equally? Do manual labels agree? | Table 3, Appendix D |
 | [`ablation/`](ablation/README.md) | How sensitive is Algorithm 1 to its initial parameters? | Appendix D |

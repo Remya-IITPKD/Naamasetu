@@ -10,6 +10,7 @@ Languages: Assamese (as), Gujarati (gu), Kannada (kn), Malayalam (ml), Marathi (
 
 | You want… | Look at |
 |---|---|
+| **Which file holds which table of the paper** (current table numbers) | [`results/revision/PAPER_TABLES.md`](results/revision/PAPER_TABLES.md) |
 | The paper's results tables | [`results/paper_tables.md`](results/paper_tables.md) (also below, under Results) |
 | The alignment tables (coverage, entity-word coverage; similarity of entity-word links; paper Tables 4, 5 and 7) | [`results/alignment_eval/`](results/alignment_eval/README.md) |
 | The appendix tables (page/sentence pairs, entity strings new to Naamapadam, class-wise alignment, training dynamics, silver-only NER) | [`results/appendix/`](results/appendix/README.md) |

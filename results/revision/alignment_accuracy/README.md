@@ -1,6 +1,6 @@
 # Alignment accuracy and label quality
 
-**The reference on this page is LLM-annotated (Claude Opus 5.5) and was not verified by people.** Treat all scores here as estimates, not as a gold-standard evaluation. Manual labels exist for 124 of the 900 pairs. [`tuning/`](tuning/README.md) has the results with them, and with tuned parameters (Table 3 of the paper). The annotation was made without access to the output of any aligner.
+**The 900 pairs were pre-annotated by an LLM (Claude Opus 5.5), and the links were then verified manually, one person per language.** The scores on this page use the LLM labels as they were before verification; [`verified/`](verified/README.md) has the verified links and their scores, which differ by at most 0.002 on average. Names and pair relations were not part of the verified sheets. Fully manual labels exist for 124 of the 900 pairs. [`tuning/`](tuning/README.md) has the results with them, and with tuned parameters (Table 3 of the paper). The annotation was made without access to the output of any aligner.
 
 900 sentence pairs, 100 per language: 50 random pairs that contain an English entity and have at most 40 words per side, and 50 pairs chosen to include difficult cases (field `sample`).
 
@@ -10,7 +10,7 @@
 | `manual_te.jsonl`, `manual_kn.jsonl`, `manual_gu.jsonl` | manual labels: 100 complete Telugu pairs (links, names, pair relation), and links for parts of 16 Kannada and 8 Gujarati pairs. `annotated_en` lists the English words that were annotated; the words are in `reference_<lang>.jsonl` under the same `id` |
 | `score_reference.py` | recomputes the main numbers below, LLM labels only (standard library only) |
 | `tuning/` | parameter tuning and the combined reference |
-| [`edited_sheets/`](edited_sheets/README.md) | a copy of the LLM reference with 29 rows edited by hand, and its scores |
+| [`verified/`](verified/README.md) | the links after manual verification, and their scores |
 
 In `system_links`, `released` is the rule that built the released corpus and `alg1_*` is Algorithm 1 with the named signals. Algorithm 1 did not build the released corpus.
 

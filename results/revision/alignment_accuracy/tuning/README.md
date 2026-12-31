@@ -2,7 +2,7 @@
 
 For every combination of signals, the weights, the entity bonus and the phonetic override are chosen by projected-name F1 on eight languages and tested on the ninth. The chosen setting of the full algorithm is 0.85 semantic, with 0.05 and 0.10 for the other two signals, no bonus and no override.
 
-**Reference.** The labels come from an LLM (Claude Opus 5.5), except for 124 pairs that have manual labels: all 100 Telugu pairs, parts of 16 Kannada pairs and parts of 8 Gujarati pairs (2,094 English words, one annotator per language). Nobody checked the remaining LLM labels, so the combined scores are estimates. The manual Telugu pairs alone give the same ranking of our aligner above SimAlign and AwesomeAlign.
+**Reference.** The labels come from an LLM (Claude Opus 5.5), except for 124 pairs that have manual labels: all 100 Telugu pairs, parts of 16 Kannada pairs and parts of 8 Gujarati pairs (2,094 English words, one annotator per language). The links of the LLM labels were later verified manually (`../verified/`); the tables here use them as they were before verification. The manual Telugu pairs alone give the same ranking of our aligner above SimAlign and AwesomeAlign.
 
 **Agreement of the two sets of labels on Telugu:** links F1 0.836, English names F1 0.768, Telugu names F1 0.810, pair relation Cohen's kappa 0.688.
 

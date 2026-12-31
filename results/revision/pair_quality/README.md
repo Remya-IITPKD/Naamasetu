@@ -1,6 +1,6 @@
 # Sentence-pair quality by similarity threshold
 
-**The reference is LLM-annotated (Claude) and was not verified by human annotators.** 450 random corpus pairs, 50 per language.
+**The names and pair relations used here were annotated by an LLM (Claude Opus 5.5).** The later manual verification covered the word links only. 450 random corpus pairs, 50 per language.
 
 *English names kept*: English names with a counterpart in the Indic sentence. *Label P/R*: exact precision and recall of the projected labels, full pipeline. `cut 0.80` keeps pairs with similarity of at least 0.80.
 

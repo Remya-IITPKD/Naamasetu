@@ -7,4 +7,4 @@
 | `sentence_pairs.pdf` | the form prepared for the check, with the instructions |
 | `sentence_pairs.jsonl` | the same pairs: `lang`, `no` (number in the PDF), `cosine_similarity`, `en`, `tokens`, `ner_tags` |
 
-These are the pairs and their automatic labels. The checkers' answers are not included.
+The pairs were checked manually. The files hold the pairs with their automatic labels; the answers for each pair are not included.

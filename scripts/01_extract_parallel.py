@@ -5,7 +5,7 @@ Pipeline:
     CSV of (target title, English title) pairs
       -> fetch both Wikipedia pages -> strip non-prose markup
       -> sentence-split (indic-nlp for target, NLTK for English)
-      -> multilingual MiniLM sentence embeddings -> cosine similarity
+      -> multilingual sentence embeddings (MiniLM or mpnet) -> cosine similarity
       -> greedy 1-1 matching above a threshold
       -> per-page JSONL/CSV + merged JSONL/CSV
 
@@ -47,13 +47,18 @@ def parse_args():
     ap.add_argument("--lang", required=True, choices=ALL_LANGS)
     ap.add_argument("--csv", required=True, help="title/url pairs CSV")
     ap.add_argument("--out-dir", required=True, help="a <lang>/ subfolder is created")
-    ap.add_argument("--model", default="paraphrase-multilingual-MiniLM-L12-v2")
+    ap.add_argument("--model", default=None,
+                    help="sentence encoder; default: MiniLM for as and mr, mpnet for the other languages")
     ap.add_argument("--sim-threshold", type=float, default=0.70)
     ap.add_argument("--embed-batch", type=int, default=64)
     ap.add_argument("--timeout", type=int, default=20)
     ap.add_argument("--min-sent-chars", type=int, default=10)
     ap.add_argument("--user-agent", default="naamasetu-research-crawler/0.1")
-    return ap.parse_args()
+    args = ap.parse_args()
+    if args.model is None:
+        args.model = ("paraphrase-multilingual-MiniLM-L12-v2" if args.lang in ("as", "mr")
+                      else "paraphrase-multilingual-mpnet-base-v2")
+    return args
 
 
 def clean_text(text: str) -> str:

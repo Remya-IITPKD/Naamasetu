@@ -9,8 +9,9 @@ This file collects what the ARR Responsible NLP Checklist asks about
 |---|---|---|
 | mBERT | `bert-base-multilingual-cased` | ~178M |
 | XLM-R base | `xlm-roberta-base` | ~278M |
-| Sentence encoder (Stage 1) | `paraphrase-multilingual-MiniLM-L12-v2` | ~118M |
-| English NER (Stage 2) | spaCy 3.x `en_core_web_sm` (exact version not recorded) | – |
+| Sentence encoder (Stage 1), Assamese and Marathi | `paraphrase-multilingual-MiniLM-L12-v2` | ~118M |
+| Sentence encoder (Stage 1), other seven languages | `paraphrase-multilingual-mpnet-base-v2` | ~278M |
+| English NER (Stage 2) | spaCy 3.5.0, `en_core_web_sm` 3.5.0 | – |
 
 ## Parallel-sentence threshold
 
@@ -34,14 +35,28 @@ All values are in `configs/hyperparameters.yaml`.
   Early stopping only decides when training ends; the checkpoint with the
   highest dev F1 is restored and evaluated. (The `best_epoch` in the training
   logs is the lowest-dev-loss epoch, which can differ.)
-* One training seed (42) per configuration; the LR sweeps and the silver-only
+* Results in `results/revision/` use seeds 42, 43 and 44. The earlier results use
+  one training seed (42) per configuration; the LR sweeps and the silver-only
   runs take about 590 GPU-hours.
 * The LR selected for every run is listed in `results/selected_runs.tsv`.
 
 Projection weights (α=0.6, β=0.2, γ=0.2, λ=0.15, θ=0.8, τ=0.40, K=2) were
-chosen empirically: several settings were tried on sample sentence pairs and
-the one that aligned entity mentions most accurately was kept. The same
-values are used for every language.
+chosen empirically on a small set of sample sentence pairs. The same values are
+used for every language.
+
+## Aligner details
+
+* **Released corpus:** a link is a candidate if Sem ≥ 0.40, or if Sem ≥ 0.25 and
+  the phonetic similarity ≥ 0.65. Maximum-weight one-to-one matching selects the
+  final links. In all released alignment files, every word has at most one link.
+* **Algorithm 1 as evaluated in the paper:** `scripts/02_project_labels.py`.
+  Sem = (1 + cosine) / 2 on layer-8 mBERT word vectors. Phonetic and romanized
+  similarity are 0 if a romanized word has fewer than four letters. H is divided
+  by its maximum in the sentence pair, and the floor τ applies to this
+  normalised H. Aligned rows and columns are masked, so links are one-to-one.
+* `scripts/naamasetu_align.py` is a simplified version. It uses the raw cosine
+  and no minimum word length, so its links can differ from the paper's.
+* Libraries: Indic NLP Library 0.92, indic_transliteration 2.3.82, jellyfish 1.2.1.
 
 ## Evaluation protocol
 

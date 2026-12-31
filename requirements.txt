@@ -6,7 +6,7 @@ datasets>=2.14
 scikit-learn>=1.2
 numpy>=1.24
 pandas>=2.0
-spacy>=3.6            # + python -m spacy download en_core_web_sm
+spacy==3.5.0          # + python -m spacy download en_core_web_sm
 sentence-transformers>=2.2
 indic-nlp-library>=0.92
 indic-transliteration>=2.3

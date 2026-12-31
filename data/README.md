@@ -1,5 +1,7 @@
 # Data
 
+> **Assamese and Marathi:** the silver and merged files listed below have scrambled word order. Use the rebuilt files in [`revision/`](revision/README.md) for new work.
+
 ## Released in this repository
 
 The parallel sentence pairs, the two baseline word alignments, the silver data and

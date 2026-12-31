@@ -17,6 +17,10 @@ Languages: Assamese (as), Gujarati (gu), Kannada (kn), Malayalam (ml), Marathi (
 | Hyperparameters of each reported model | [`results/selected_runs.tsv`](results/selected_runs.tsv), [`configs/hyperparameters.yaml`](configs/hyperparameters.yaml) |
 | The parallel sentence pairs and SimAlign / awesome-align outputs | `data/parallel/` (see [`data/README.md`](data/README.md)) |
 | The hybrid aligner's word alignments | `data/projected/<lang>/alignment_results_<lang>.jsonl.gz` |
+| **Revision results**: three-seed NER, corpus comparison, culture-specific entities, error analysis | [`results/revision/`](results/revision/README.md) |
+| Intended use and limitations (**training data only, not a benchmark**) | [`docs/INTENDED_USE.md`](docs/INTENDED_USE.md) |
+| Rebuilt Assamese and Marathi silver data | [`data/revision/`](data/revision/README.md) |
+| 15 sentence pairs per language for the manual check | [`docs/sentence_pair_check/`](docs/sentence_pair_check/README.md) |
 | Example: how the festival *Vishu* is labelled | [`docs/examples/vishu_ml.md`](docs/examples/vishu_ml.md) |
 | The silver data and merged training sets | `data/projected/`, `data/augmented/` (see [`data/README.md`](data/README.md)) |
 | Compute, software versions, evaluation details | [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) |
@@ -28,7 +32,7 @@ Languages: Assamese (as), Gujarati (gu), Kannada (kn), Malayalam (ml), Marathi (
 
 ```
  Wikipedia title pairs
-        │  01_extract_parallel.py     MiniLM sentence embeddings + greedy 1-1 matching
+        │  01_extract_parallel.py     multilingual sentence embeddings + greedy 1-1 matching
         ▼
  EN–Indic parallel sentences
         │  02_project_labels.py       spaCy EN NER → hybrid alignment (Alg. 1) → BIO projection
@@ -60,7 +64,7 @@ Languages: Assamese (as), Gujarati (gu), Kannada (kn), Malayalam (ml), Marathi (
 │   ├── 00_prepare_naamapadam.py
 │   ├── 01_extract_parallel.py
 │   ├── 02_project_labels.py
-│   ├── naamasetu_align.py       Algorithm 1 of the paper, line by line (alignment + BIO projection)
+│   ├── naamasetu_align.py       Algorithm 1, simplified (differences: docs/REPRODUCIBILITY.md)
 │   ├── 03_filter_silver.py
 │   ├── 03b_consistency_filter.py  (optional) keep silver sentences a gold-trained model agrees with
 │   ├── 04_merge_silver_gold.py
@@ -173,6 +177,10 @@ their scores are uncertain.
 ## Data
 
 The parallel sentence pairs with their SimAlign, awesome-align and hybrid word alignments, the Naamasetu silver data and the merged training sets for all nine languages are included in this repository, gzipped, under `data/parallel/`, `data/projected/` and `data/augmented/`. See [`data/README.md`](data/README.md) for the layout, formats and statistics.
+
+## Intended use
+
+Additional training data only. The labels are automatic and noisy; do not use them as a test set or benchmark. See [`docs/INTENDED_USE.md`](docs/INTENDED_USE.md).
 
 ## Licence
 

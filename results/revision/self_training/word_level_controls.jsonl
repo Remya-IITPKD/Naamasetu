@@ -1,0 +1,98 @@
+{"lang": "as", "k": "gold_vs_aug", "seeds": [3, 3], "w": [72.84, 73.17], "s": [47.34, 44.29], "word_f1_b_minus_a_ci": [0.33, -5.99, 4.02], "span_f1_b_minus_a_ci": [-3.04, -11.59, 3.61]}
+{"lang": "as", "k": "self_vs_aug", "seeds": [3, 3], "w": [71.83, 73.17], "s": [43.45, 44.29], "word_f1_b_minus_a_ci": [1.34, -2.56, 5.39], "span_f1_b_minus_a_ci": [0.84, -5.38, 8.24]}
+{"lang": "as", "k": "gold_vs_mlm", "seeds": [3, 3], "w": [72.84, 73.22], "s": [47.34, 51.32], "word_f1_b_minus_a_ci": [0.38, -5.97, 8.25], "span_f1_b_minus_a_ci": [3.99, -3.46, 11.91]}
+{"lang": "as", "k": "aug_vs_mlm", "seeds": [3, 3], "w": [73.17, 73.22], "s": [44.29, 51.32], "word_f1_b_minus_a_ci": [0.04, -6.28, 9.56], "span_f1_b_minus_a_ci": [7.03, -0.95, 17.35]}
+{"lang": "as", "k": "sampurner_added_vs_aug", "seeds": [3, 3], "w": [75.54, 73.17], "s": [49.85, 44.29], "word_f1_b_minus_a_ci": [-2.36, -6.41, 0.95], "span_f1_b_minus_a_ci": [-5.56, -11.54, -0.55]}
+{"lang": "as", "k": "sampurner_added_vs_aug", "seeds": [3, 3], "test": "asner_test_as", "w": [58.45, 60.44], "s": [27.83, 29.81], "word_f1_b_minus_a_ci": [1.99, 1.08, 2.93], "span_f1_b_minus_a_ci": [1.98, 1.13, 2.85]}
+{"lang": "as", "k": "xfer_self_vs_aug", "seeds": [3, 3], "ds": "asner", "n": "n1000", "w": [60.74, 62.81], "s": [50.28, 53.82], "word_f1_b_minus_a_ci": [2.08, 1.03, 3.07], "span_f1_b_minus_a_ci": [3.54, 2.54, 4.52]}
+{"lang": "as", "k": "xfer_gold_vs_aug", "seeds": [3, 3], "ds": "asner", "n": "n1000", "w": [61.78, 62.81], "s": [54.01, 53.82], "word_f1_b_minus_a_ci": [1.04, -0.11, 2.15], "span_f1_b_minus_a_ci": [-0.19, -1.2, 0.76]}
+{"lang": "as", "k": "xfer_self_vs_aug", "seeds": [3, 3], "ds": "asner", "n": "n500", "w": [60.75, 61.65], "s": [50.3, 52.33], "word_f1_b_minus_a_ci": [0.9, -0.07, 1.91], "span_f1_b_minus_a_ci": [2.02, 1.12, 3.01]}
+{"lang": "as", "k": "xfer_gold_vs_aug", "seeds": [3, 3], "ds": "asner", "n": "n500", "w": [64.36, 61.65], "s": [54.86, 52.33], "word_f1_b_minus_a_ci": [-2.72, -3.58, -1.82], "span_f1_b_minus_a_ci": [-2.54, -3.62, -1.44]}
+{"lang": "as", "k": "xfer_self_vs_aug", "seeds": [3, 3], "ds": "asner", "n": "nall", "w": [88.32, 88.36], "s": [86.77, 87.08], "word_f1_b_minus_a_ci": [0.04, -0.55, 0.61], "span_f1_b_minus_a_ci": [0.31, -0.46, 1.06]}
+{"lang": "as", "k": "xfer_gold_vs_aug", "seeds": [3, 3], "ds": "asner", "n": "nall", "w": [88.74, 88.36], "s": [87.04, 87.08], "word_f1_b_minus_a_ci": [-0.37, -1.11, 0.34], "span_f1_b_minus_a_ci": [0.03, -0.73, 0.8]}
+{"lang": "as", "k": "class", "m": "xlmr_gold", "PER": 89.82, "LOC": 55.42, "ORG": 72.37}
+{"lang": "as", "k": "class", "m": "xlmr_aug", "PER": 86.14, "LOC": 50.88, "ORG": 77.2}
+{"lang": "as", "k": "class", "m": "mbert_gold", "PER": 71.64, "LOC": 44.54, "ORG": 70.68}
+{"lang": "as", "k": "class", "m": "mbert_aug", "PER": 58.44, "LOC": 57.04, "ORG": 74.67}
+{"lang": "gu", "k": "gold_vs_aug", "seeds": [3, 3], "w": [84.38, 84.06], "s": [79.14, 78.75], "word_f1_b_minus_a_ci": [-0.32, -0.92, 0.37], "span_f1_b_minus_a_ci": [-0.39, -1.16, 0.44]}
+{"lang": "gu", "k": "self_vs_aug", "seeds": [3, 3], "w": [84.41, 84.06], "s": [79.01, 78.75], "word_f1_b_minus_a_ci": [-0.35, -0.92, 0.24], "span_f1_b_minus_a_ci": [-0.26, -1.04, 0.53]}
+{"lang": "gu", "k": "gold_vs_mlm", "seeds": [3, 3], "w": [84.38, 84.3], "s": [79.14, 79.2], "word_f1_b_minus_a_ci": [-0.08, -0.67, 0.47], "span_f1_b_minus_a_ci": [0.06, -0.69, 0.8]}
+{"lang": "gu", "k": "aug_vs_mlm", "seeds": [3, 3], "w": [84.06, 84.3], "s": [78.75, 79.2], "word_f1_b_minus_a_ci": [0.24, -0.57, 0.97], "span_f1_b_minus_a_ci": [0.45, -0.46, 1.28]}
+{"lang": "gu", "k": "sampurner_added_vs_aug", "seeds": [3, 3], "w": [84.25, 84.06], "s": [78.77, 78.75], "word_f1_b_minus_a_ci": [-0.19, -0.85, 0.47], "span_f1_b_minus_a_ci": [-0.02, -0.77, 0.77]}
+{"lang": "gu", "k": "class", "m": "xlmr_gold", "PER": 93.93, "LOC": 82.17, "ORG": 72.23}
+{"lang": "gu", "k": "class", "m": "xlmr_aug", "PER": 93.07, "LOC": 81.57, "ORG": 72.85}
+{"lang": "gu", "k": "class", "m": "mbert_gold", "PER": 93.3, "LOC": 80.89, "ORG": 72.39}
+{"lang": "gu", "k": "class", "m": "mbert_aug", "PER": 93.0, "LOC": 81.56, "ORG": 71.75}
+{"lang": "kn", "k": "gold_vs_aug", "seeds": [3, 3], "w": [86.24, 85.78], "s": [78.81, 78.41], "word_f1_b_minus_a_ci": [-0.47, -1.19, 0.25], "span_f1_b_minus_a_ci": [-0.39, -1.26, 0.47]}
+{"lang": "kn", "k": "self_vs_aug", "seeds": [3, 3], "w": [87.2, 85.78], "s": [79.82, 78.41], "word_f1_b_minus_a_ci": [-1.42, -2.22, -0.59], "span_f1_b_minus_a_ci": [-1.4, -2.41, -0.32]}
+{"lang": "kn", "k": "gold_vs_mlm", "seeds": [3, 3], "w": [86.24, 87.75], "s": [78.81, 80.49], "word_f1_b_minus_a_ci": [1.51, 0.76, 2.3], "span_f1_b_minus_a_ci": [1.68, 0.7, 2.65]}
+{"lang": "kn", "k": "aug_vs_mlm", "seeds": [3, 3], "w": [85.78, 87.75], "s": [78.41, 80.49], "word_f1_b_minus_a_ci": [1.97, 1.16, 2.83], "span_f1_b_minus_a_ci": [2.07, 0.95, 3.23]}
+{"lang": "kn", "k": "sampurner_added_vs_aug", "seeds": [3, 3], "w": [87.54, 85.78], "s": [80.53, 78.41], "word_f1_b_minus_a_ci": [-1.77, -2.54, -1.03], "span_f1_b_minus_a_ci": [-2.11, -3.22, -0.98]}
+{"lang": "kn", "k": "class", "m": "xlmr_gold", "PER": 92.92, "LOC": 82.07, "ORG": 76.72}
+{"lang": "kn", "k": "class", "m": "xlmr_aug", "PER": 92.45, "LOC": 81.65, "ORG": 76.01}
+{"lang": "kn", "k": "class", "m": "mbert_gold", "PER": 92.97, "LOC": 83.75, "ORG": 75.6}
+{"lang": "kn", "k": "class", "m": "mbert_aug", "PER": 92.33, "LOC": 82.2, "ORG": 74.85}
+{"lang": "ml", "k": "gold_vs_aug", "seeds": [3, 3], "w": [86.5, 85.01], "s": [80.73, 78.55], "word_f1_b_minus_a_ci": [-1.49, -2.35, -0.66], "span_f1_b_minus_a_ci": [-2.18, -3.28, -1.11]}
+{"lang": "ml", "k": "self_vs_aug", "seeds": [3, 3], "w": [85.5, 85.01], "s": [78.85, 78.55], "word_f1_b_minus_a_ci": [-0.49, -1.25, 0.23], "span_f1_b_minus_a_ci": [-0.3, -1.34, 0.69]}
+{"lang": "ml", "k": "gold_vs_mlm", "seeds": [3, 3], "w": [86.5, 85.78], "s": [80.73, 79.41], "word_f1_b_minus_a_ci": [-0.72, -1.44, -0.02], "span_f1_b_minus_a_ci": [-1.32, -2.16, -0.49]}
+{"lang": "ml", "k": "aug_vs_mlm", "seeds": [3, 3], "w": [85.01, 85.78], "s": [78.55, 79.41], "word_f1_b_minus_a_ci": [0.77, 0.14, 1.47], "span_f1_b_minus_a_ci": [0.86, 0.0, 1.78]}
+{"lang": "ml", "k": "class", "m": "xlmr_gold", "PER": 93.45, "LOC": 88.27, "ORG": 65.93}
+{"lang": "ml", "k": "class", "m": "xlmr_aug", "PER": 92.57, "LOC": 84.87, "ORG": 65.34}
+{"lang": "ml", "k": "class", "m": "mbert_gold", "PER": 92.85, "LOC": 85.76, "ORG": 66.1}
+{"lang": "ml", "k": "class", "m": "mbert_aug", "PER": 92.16, "LOC": 84.22, "ORG": 63.52}
+{"lang": "mr", "k": "gold_vs_aug", "seeds": [3, 3], "w": [87.46, 85.85], "s": [80.89, 78.85], "word_f1_b_minus_a_ci": [-1.61, -2.47, -0.86], "span_f1_b_minus_a_ci": [-2.04, -3.11, -1.07]}
+{"lang": "mr", "k": "self_vs_aug", "seeds": [3, 3], "w": [86.73, 85.85], "s": [80.46, 78.85], "word_f1_b_minus_a_ci": [-0.88, -1.61, -0.22], "span_f1_b_minus_a_ci": [-1.6, -2.5, -0.8]}
+{"lang": "mr", "k": "gold_vs_mlm", "seeds": [3, 3], "w": [87.46, 86.43], "s": [80.89, 79.7], "word_f1_b_minus_a_ci": [-1.03, -1.71, -0.41], "span_f1_b_minus_a_ci": [-1.19, -2.03, -0.35]}
+{"lang": "mr", "k": "aug_vs_mlm", "seeds": [3, 3], "w": [85.85, 86.43], "s": [78.85, 79.7], "word_f1_b_minus_a_ci": [0.57, -0.08, 1.25], "span_f1_b_minus_a_ci": [0.85, -0.02, 1.77]}
+{"lang": "mr", "k": "sampurner_added_vs_aug", "seeds": [3, 3], "w": [87.26, 85.85], "s": [80.6, 78.85], "word_f1_b_minus_a_ci": [-1.4, -2.25, -0.62], "span_f1_b_minus_a_ci": [-1.75, -2.86, -0.67]}
+{"lang": "mr", "k": "sampurner_added_vs_aug", "seeds": [3, 3], "test": "mahaner_test_mr", "w": [74.57, 72.38], "s": [69.65, 66.95], "word_f1_b_minus_a_ci": [-2.19, -3.29, -1.13], "span_f1_b_minus_a_ci": [-2.7, -3.98, -1.38]}
+{"lang": "mr", "k": "xfer_self_vs_aug", "seeds": [3, 3], "ds": "mahaner", "n": "n100", "w": [75.77, 75.05], "s": [70.94, 70.88], "word_f1_b_minus_a_ci": [-0.72, -2.11, 0.77], "span_f1_b_minus_a_ci": [-0.05, -1.66, 1.64]}
+{"lang": "mr", "k": "xfer_gold_vs_aug", "seeds": [3, 3], "ds": "mahaner", "n": "n100", "w": [78.26, 75.05], "s": [74.06, 70.88], "word_f1_b_minus_a_ci": [-3.21, -4.66, -1.83], "span_f1_b_minus_a_ci": [-3.18, -4.93, -1.51]}
+{"lang": "mr", "k": "xfer_self_vs_aug", "seeds": [3, 3], "ds": "mahaner", "n": "n1000", "w": [80.1, 80.42], "s": [74.94, 76.17], "word_f1_b_minus_a_ci": [0.32, -0.97, 1.62], "span_f1_b_minus_a_ci": [1.23, -0.19, 2.61]}
+{"lang": "mr", "k": "xfer_gold_vs_aug", "seeds": [3, 3], "ds": "mahaner", "n": "n1000", "w": [83.63, 80.42], "s": [77.72, 76.17], "word_f1_b_minus_a_ci": [-3.2, -4.75, -1.92], "span_f1_b_minus_a_ci": [-1.55, -3.15, -0.01]}
+{"lang": "mr", "k": "xfer_self_vs_aug", "seeds": [3, 3], "ds": "mahaner", "n": "n250", "w": [77.22, 77.94], "s": [72.02, 72.96], "word_f1_b_minus_a_ci": [0.71, -0.53, 2.01], "span_f1_b_minus_a_ci": [0.93, -0.6, 2.55]}
+{"lang": "mr", "k": "xfer_gold_vs_aug", "seeds": [3, 3], "ds": "mahaner", "n": "n250", "w": [81.1, 77.94], "s": [76.11, 72.96], "word_f1_b_minus_a_ci": [-3.17, -4.48, -1.92], "span_f1_b_minus_a_ci": [-3.15, -4.64, -1.73]}
+{"lang": "mr", "k": "xfer_self_vs_aug", "seeds": [3, 3], "ds": "mahaner", "n": "n50", "w": [74.83, 75.27], "s": [70.23, 70.64], "word_f1_b_minus_a_ci": [0.44, -0.93, 1.96], "span_f1_b_minus_a_ci": [0.41, -1.19, 2.16]}
+{"lang": "mr", "k": "xfer_gold_vs_aug", "seeds": [3, 3], "ds": "mahaner", "n": "n50", "w": [78.39, 75.27], "s": [73.88, 70.64], "word_f1_b_minus_a_ci": [-3.12, -4.65, -1.62], "span_f1_b_minus_a_ci": [-3.24, -4.86, -1.67]}
+{"lang": "mr", "k": "xfer_self_vs_aug", "seeds": [3, 3], "ds": "mahaner", "n": "n500", "w": [77.86, 78.59], "s": [72.7, 74.65], "word_f1_b_minus_a_ci": [0.73, -0.6, 2.2], "span_f1_b_minus_a_ci": [1.96, 0.43, 3.69]}
+{"lang": "mr", "k": "xfer_gold_vs_aug", "seeds": [3, 3], "ds": "mahaner", "n": "n500", "w": [80.77, 78.59], "s": [75.5, 74.65], "word_f1_b_minus_a_ci": [-2.18, -3.63, -0.89], "span_f1_b_minus_a_ci": [-0.85, -2.27, 0.61]}
+{"lang": "mr", "k": "xfer_self_vs_aug", "seeds": [3, 3], "ds": "mahaner", "n": "nall", "w": [86.55, 87.06], "s": [81.63, 82.28], "word_f1_b_minus_a_ci": [0.51, -0.47, 1.52], "span_f1_b_minus_a_ci": [0.65, -0.56, 1.95]}
+{"lang": "mr", "k": "xfer_gold_vs_aug", "seeds": [3, 3], "ds": "mahaner", "n": "nall", "w": [88.41, 87.06], "s": [83.32, 82.28], "word_f1_b_minus_a_ci": [-1.35, -2.35, -0.39], "span_f1_b_minus_a_ci": [-1.04, -2.23, 0.14]}
+{"lang": "mr", "k": "class", "m": "xlmr_gold", "PER": 94.47, "LOC": 86.97, "ORG": 75.11}
+{"lang": "mr", "k": "class", "m": "xlmr_aug", "PER": 93.47, "LOC": 84.41, "ORG": 73.18}
+{"lang": "mr", "k": "class", "m": "mbert_gold", "PER": 92.96, "LOC": 84.8, "ORG": 71.56}
+{"lang": "mr", "k": "class", "m": "mbert_aug", "PER": 93.0, "LOC": 85.36, "ORG": 72.94}
+{"lang": "or", "k": "gold_vs_aug", "seeds": [3, 3], "w": [54.6, 53.66], "s": [39.25, 39.5], "word_f1_b_minus_a_ci": [-0.94, -2.18, 0.32], "span_f1_b_minus_a_ci": [0.26, -1.29, 1.83]}
+{"lang": "or", "k": "self_vs_aug", "seeds": [3, 3], "w": [54.52, 53.66], "s": [38.95, 39.5], "word_f1_b_minus_a_ci": [-0.86, -2.18, 0.52], "span_f1_b_minus_a_ci": [0.55, -0.94, 2.08]}
+{"lang": "or", "k": "gold_vs_mlm", "seeds": [3, 3], "w": [54.6, 53.31], "s": [39.25, 38.4], "word_f1_b_minus_a_ci": [-1.29, -2.94, 0.35], "span_f1_b_minus_a_ci": [-0.84, -2.5, 0.87]}
+{"lang": "or", "k": "aug_vs_mlm", "seeds": [3, 3], "w": [53.66, 53.31], "s": [39.5, 38.4], "word_f1_b_minus_a_ci": [-0.34, -2.07, 1.38], "span_f1_b_minus_a_ci": [-1.1, -2.92, 0.74]}
+{"lang": "or", "k": "sampurner_added_vs_aug", "seeds": [3, 3], "w": [55.05, 53.66], "s": [39.71, 39.5], "word_f1_b_minus_a_ci": [-1.4, -2.77, -0.08], "span_f1_b_minus_a_ci": [-0.21, -1.8, 1.34]}
+{"lang": "or", "k": "class", "m": "xlmr_gold", "PER": 61.06, "LOC": 55.25, "ORG": 42.76}
+{"lang": "or", "k": "class", "m": "xlmr_aug", "PER": 60.95, "LOC": 54.62, "ORG": 39.9}
+{"lang": "or", "k": "class", "m": "mbert_gold", "PER": 35.94, "LOC": 35.26, "ORG": 8.26}
+{"lang": "or", "k": "class", "m": "mbert_aug", "PER": 36.75, "LOC": 37.26, "ORG": 7.34}
+{"lang": "pa", "k": "gold_vs_aug", "seeds": [3, 3], "w": [81.96, 81.7], "s": [69.79, 69.46], "word_f1_b_minus_a_ci": [-0.26, -0.9, 0.4], "span_f1_b_minus_a_ci": [-0.33, -1.28, 0.58]}
+{"lang": "pa", "k": "self_vs_aug", "seeds": [3, 3], "w": [81.88, 81.7], "s": [70.2, 69.46], "word_f1_b_minus_a_ci": [-0.18, -0.9, 0.57], "span_f1_b_minus_a_ci": [-0.74, -1.82, 0.31]}
+{"lang": "pa", "k": "gold_vs_mlm", "seeds": [3, 3], "w": [81.96, 81.5], "s": [69.79, 69.32], "word_f1_b_minus_a_ci": [-0.46, -1.02, 0.1], "span_f1_b_minus_a_ci": [-0.47, -1.2, 0.25]}
+{"lang": "pa", "k": "aug_vs_mlm", "seeds": [3, 3], "w": [81.7, 81.5], "s": [69.46, 69.32], "word_f1_b_minus_a_ci": [-0.2, -0.83, 0.45], "span_f1_b_minus_a_ci": [-0.14, -1.15, 0.88]}
+{"lang": "pa", "k": "sampurner_added_vs_aug", "seeds": [3, 3], "w": [81.72, 81.7], "s": [69.76, 69.46], "word_f1_b_minus_a_ci": [-0.02, -0.83, 0.76], "span_f1_b_minus_a_ci": [-0.3, -1.42, 0.82]}
+{"lang": "pa", "k": "class", "m": "xlmr_gold", "PER": 90.22, "LOC": 78.64, "ORG": 73.91}
+{"lang": "pa", "k": "class", "m": "xlmr_aug", "PER": 89.77, "LOC": 79.98, "ORG": 72.77}
+{"lang": "pa", "k": "class", "m": "mbert_gold", "PER": 89.7, "LOC": 80.15, "ORG": 72.0}
+{"lang": "pa", "k": "class", "m": "mbert_aug", "PER": 89.97, "LOC": 79.28, "ORG": 73.32}
+{"lang": "ta", "k": "gold_vs_aug", "seeds": [3, 3], "w": [78.23, 78.83], "s": [69.99, 70.72], "word_f1_b_minus_a_ci": [0.6, -0.46, 1.68], "span_f1_b_minus_a_ci": [0.73, -0.81, 2.19]}
+{"lang": "ta", "k": "self_vs_aug", "seeds": [3, 3], "w": [78.24, 78.83], "s": [70.37, 70.72], "word_f1_b_minus_a_ci": [0.59, -0.52, 1.69], "span_f1_b_minus_a_ci": [0.35, -1.04, 1.81]}
+{"lang": "ta", "k": "gold_vs_mlm", "seeds": [3, 3], "w": [78.23, 78.87], "s": [69.99, 70.63], "word_f1_b_minus_a_ci": [0.64, -0.13, 1.37], "span_f1_b_minus_a_ci": [0.64, -0.52, 1.77]}
+{"lang": "ta", "k": "aug_vs_mlm", "seeds": [3, 3], "w": [78.83, 78.87], "s": [70.72, 70.63], "word_f1_b_minus_a_ci": [0.04, -1.08, 1.15], "span_f1_b_minus_a_ci": [-0.09, -1.6, 1.45]}
+{"lang": "ta", "k": "class", "m": "xlmr_gold", "PER": 87.08, "LOC": 78.64, "ORG": 67.44}
+{"lang": "ta", "k": "class", "m": "xlmr_aug", "PER": 87.53, "LOC": 78.9, "ORG": 67.94}
+{"lang": "ta", "k": "class", "m": "mbert_gold", "PER": 86.33, "LOC": 79.54, "ORG": 65.42}
+{"lang": "ta", "k": "class", "m": "mbert_aug", "PER": 86.01, "LOC": 77.23, "ORG": 66.93}
+{"lang": "te", "k": "gold_vs_aug", "seeds": [3, 3], "w": [88.79, 87.42], "s": [82.36, 79.73], "word_f1_b_minus_a_ci": [-1.37, -2.6, -0.29], "span_f1_b_minus_a_ci": [-2.63, -4.38, -1.05]}
+{"lang": "te", "k": "self_vs_aug", "seeds": [3, 3], "w": [88.29, 87.42], "s": [80.81, 79.73], "word_f1_b_minus_a_ci": [-0.86, -2.3, 0.48], "span_f1_b_minus_a_ci": [-1.09, -2.74, 0.54]}
+{"lang": "te", "k": "gold_vs_mlm", "seeds": [3, 3], "w": [88.79, 88.23], "s": [82.36, 80.49], "word_f1_b_minus_a_ci": [-0.56, -1.29, 0.12], "span_f1_b_minus_a_ci": [-1.88, -2.82, -0.97]}
+{"lang": "te", "k": "aug_vs_mlm", "seeds": [3, 3], "w": [87.42, 88.23], "s": [79.73, 80.49], "word_f1_b_minus_a_ci": [0.81, -0.34, 2.08], "span_f1_b_minus_a_ci": [0.76, -0.71, 2.35]}
+{"lang": "te", "k": "class", "m": "xlmr_gold", "PER": 93.56, "LOC": 86.01, "ORG": 81.0}
+{"lang": "te", "k": "class", "m": "xlmr_aug", "PER": 92.52, "LOC": 83.77, "ORG": 79.83}
+{"lang": "te", "k": "class", "m": "mbert_gold", "PER": 92.86, "LOC": 85.56, "ORG": 80.87}
+{"lang": "te", "k": "class", "m": "mbert_aug", "PER": 92.0, "LOC": 82.69, "ORG": 78.74}

@@ -1,8 +1,8 @@
-# Tuned aligner and combined reference (Table 3 of the paper)
+# Tuned aligner (Table 3 of the paper) and combined reference
 
 For every combination of signals, the weights, the entity bonus and the phonetic override are chosen by projected-name F1 on eight languages and tested on the ninth. The chosen setting of the full algorithm is 0.85 semantic, with 0.05 and 0.10 for the other two signals, no bonus and no override.
 
-**Reference.** The labels come from an LLM (Claude Opus 5.5), except for 124 pairs that have manual labels: all 100 Telugu pairs, parts of 16 Kannada pairs and parts of 8 Gujarati pairs (2,094 English words, one annotator per language). The links of the LLM labels were later verified manually (`../verified/`); the tables here use them as they were before verification. The manual Telugu pairs alone give the same ranking of our aligner above SimAlign and AwesomeAlign.
+**Reference.** Table 3 of the paper uses the labels of an LLM (Claude Opus 5.5) for all 900 pairs. In the combined reference, manual labels replace them for 124 pairs: all 100 Telugu pairs, parts of 16 Kannada pairs and parts of 8 Gujarati pairs (2,094 English words, one annotator per language). The links of the LLM labels were later verified manually (`../verified/`); the tables here use them as they were before verification. The manual Telugu pairs alone give the same ranking of our aligner above SimAlign and AwesomeAlign.
 
 **Agreement of the two sets of labels on Telugu:** links F1 0.836, English names F1 0.768, Telugu names F1 0.810, pair relation Cohen's kappa 0.688.
 
@@ -10,7 +10,7 @@ The released corpus was built with the *released rule*, not with the full algori
 
 `combined_table.py` prints the tables below from the files in this folder and in `../`.
 
-## Combined reference (Table 3 of the paper) (900 pairs)
+## Combined reference (900 pairs)
 
 | Aligner | P | R | F1 | Projected names F1 |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ Difference of the full algorithm (2,000 paired resamples, 95% CI):
 | Semantic + romanized | +0.003 [-0.005, +0.011] | +0.017 [+0.005, +0.030] |
 | Semantic + phonetic | +0.005 [-0.003, +0.013] | +0.014 [+0.002, +0.026] |
 
-## LLM labels only (900 pairs)
+## LLM labels only (Table 3 of the paper) (900 pairs)
 
 | Aligner | P | R | F1 | Projected names F1 |
 |---|---|---|---|---|

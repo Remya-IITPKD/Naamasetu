@@ -1,6 +1,6 @@
 # Manually verified alignment links
 
-The 900 pairs were pre-annotated by an LLM (Claude Opus 5.5), and the links were then verified manually, one person per language. The verification changed the links of 29 of the 17,050 English words (Assamese 4, Gujarati 3, Kannada 5, Malayalam 5, Marathi 3, Odia 2, Punjabi 4, Tamil 1, Telugu 2) and some Sure/Unsure marks. Because the checkers started from the LLM labels, this is not an independent manual annotation. The labels made from scratch are `../manual_te.jsonl`, `../manual_kn.jsonl` and `../manual_gu.jsonl`, and Table 3 of the paper uses those.
+The 900 pairs were pre-annotated by an LLM (Claude Opus 5.5), and the links were then verified manually, one person per language. The verification changed the links of 29 of the 17,050 English words (Assamese 4, Gujarati 3, Kannada 5, Malayalam 5, Marathi 3, Odia 2, Punjabi 4, Tamil 1, Telugu 2) and some Sure/Unsure marks. Because the checkers started from the LLM labels, this is not an independent manual annotation. The labels made from scratch are `../manual_te.jsonl`, `../manual_kn.jsonl` and `../manual_gu.jsonl`. Table 3 of the paper uses the LLM labels from before verification.
 
 - `verified_<lang>.jsonl`: links. The words are in `../reference_<lang>.jsonl` under the same `id`. The sheets had no names, so the names are those of the LLM reference and *Projected names F1* does not reflect the verification.
 - `counts_verified_<lang>.json.gz`: counts per setting, in the format described in `../tuning/combined_table.py`.

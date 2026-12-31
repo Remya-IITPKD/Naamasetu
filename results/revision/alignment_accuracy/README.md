@@ -1,6 +1,6 @@
 # Alignment accuracy and label quality
 
-**The 900 pairs were pre-annotated by an LLM (Claude Opus 5.5), and the links were then verified manually, one person per language.** The scores on this page use the LLM labels as they were before verification; [`verified/`](verified/README.md) has the verified links and their scores, which differ by at most 0.002 on average. Names and pair relations were not part of the verified sheets. Fully manual labels exist for 124 of the 900 pairs. [`tuning/`](tuning/README.md) has the results with them, and with tuned parameters (Table 3 of the paper). The annotation was made without access to the output of any aligner.
+**The 900 pairs were pre-annotated by an LLM (Claude Opus 5.5), and the links were then verified manually, one person per language.** The scores on this page use the LLM labels as they were before verification; [`verified/`](verified/README.md) has the verified links and their scores, which differ by at most 0.002 on average. Names and pair relations were not part of the verified sheets. Fully manual labels exist for 124 of the 900 pairs. [`tuning/`](tuning/README.md) has the results with them, and with tuned parameters (Table 3 of the paper is the table "LLM labels only" there). The annotation was made without access to the output of any aligner.
 
 900 sentence pairs, 100 per language: 50 random pairs that contain an English entity and have at most 40 words per side, and 50 pairs chosen to include difficult cases (field `sample`).
 

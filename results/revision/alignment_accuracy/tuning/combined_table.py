@@ -3,7 +3,7 @@
 
     python results/revision/alignment_accuracy/tuning/combined_table.py
 
-Three references: LLM labels only; the manual Telugu pairs only; and the combined reference of the paper,
+Three references: LLM labels only; the manual Telugu pairs only; and a combined reference,
 in which the manual labels replace the LLM labels where they exist. Needs numpy.
 
 counts_llm_<lang>.json.gz / counts_manual_<lang>.json.gz: setting -> pair -> nine counts, (correct, predicted,
@@ -92,7 +92,7 @@ def table(title, c, b, langs, pick=None):
 
 
 if __name__ == "__main__":
-    table("Combined reference (Table 3 of the paper)", {L: merge(llm[L], man[L], L) if L in MANUAL else llm[L] for L in LS},
+    table("Combined reference", {L: merge(llm[L], man[L], L) if L in MANUAL else llm[L] for L in LS},
           {L: merge(bl_llm[L], bl_man[L], L) if L in MANUAL else bl_llm[L] for L in LS}, LS)
-    pick = table("LLM labels only", llm, bl_llm, LS)
+    pick = table("LLM labels only (Table 3 of the paper)", llm, bl_llm, LS)
     table("Manual labels only, Telugu; parameters chosen on the other eight languages", man, bl_man, ["te"], pick)

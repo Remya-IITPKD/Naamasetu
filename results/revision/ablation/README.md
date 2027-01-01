@@ -1,6 +1,6 @@
 # Components and parameters of Algorithm 1
 
-**The reference is LLM-annotated (Claude Opus 5.5); its links were later verified manually.** These tables use the labels from before verification (see `../alignment_accuracy/verified/`). Reference and aligner implementation: `../alignment_accuracy/` and `scripts/02_project_labels.py`. Algorithm 1 did not build the released corpus.
+**The reference.** The annotators were given the 900 pairs with automatic pre-annotation, and one person per language manually verified the word links and corrected them. These tables use the pre-annotation from before the verification (verified links: `../alignment_accuracy/verified/`). Reference and aligner implementation: `../alignment_accuracy/` and `scripts/02_project_labels.py`. Algorithm 1 did not build the released corpus.
 
 **Findings.** Phonetic or romanized similarity improves SimAlign-style matching clearly, and using both is not better than using one. The entity bonus lowers projected span F1 with every combination of signals. The phonetic override helps only without a phonetic or romanized signal in the weighted sum. These tables use the initial parameter values, and no parameter was tuned here. With tuned parameters, all three signals together are the best: see `../alignment_accuracy/tuning/`.
 

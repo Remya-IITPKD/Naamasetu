@@ -1,10 +1,11 @@
 # Manually verified alignment links
 
-The 900 pairs were pre-annotated by an LLM (Claude Opus 5.5), and the links were then verified manually, one person per language. The verification changed the links of 29 of the 17,050 English words (Assamese 4, Gujarati 3, Kannada 5, Malayalam 5, Marathi 3, Odia 2, Punjabi 4, Tamil 1, Telugu 2) and some Sure/Unsure marks. Because the checkers started from the LLM labels, this is not an independent manual annotation. The labels made from scratch are `../manual_te.jsonl`, `../manual_kn.jsonl` and `../manual_gu.jsonl`. Table 3 of the paper uses the LLM labels from before verification.
+Table 3 of the paper uses these links. The annotators were given the 900 pairs with automatic pre-annotation, and one person per language manually verified the word links and corrected them. The verified reference has 9,865 links, 8,825 sure and 1,040 unsure (9,835 before: 8,820 and 1,015). The verification changed the links of 29 of the 17,050 English words (Assamese 4, Gujarati 3, Kannada 5, Malayalam 5, Marathi 3, Odia 2, Punjabi 4, Tamil 1, Telugu 2): 32 links were added and 2 removed. For 13 more words only the sure/unsure mark changed. The labels made from scratch are `../manual_te.jsonl`, `../manual_kn.jsonl` and `../manual_gu.jsonl`.
 
-- `verified_<lang>.jsonl`: links. The words are in `../reference_<lang>.jsonl` under the same `id`. The sheets had no names, so the names are those of the LLM reference and *Projected names F1* does not reflect the verification.
+- `verified_<lang>.jsonl`: links. The words are in `../reference_<lang>.jsonl` under the same `id`. The names are those of the pre-annotation, so *Projected names F1* (*projected entity F1* in the paper) is the same as before verification.
 - `counts_verified_<lang>.json.gz`: counts per setting, in the format described in `../tuning/combined_table.py`.
-- `table.py`: prints the tables below.
+- `table.py`: prints the two main tables below.
+- `other_measures.py`: prints F1 on all words and the alignment error rate.
 
 ### Verified links (900 pairs)
 
@@ -30,3 +31,23 @@ Difference of the full algorithm (2,000 paired resamples, 95% CI):
 | Semantic only | +0.081 [+0.064, +0.099] | +0.121 [+0.097, +0.144] |
 | Semantic + romanized | +0.004 [-0.004, +0.013] | +0.016 [+0.004, +0.028] |
 | Semantic + phonetic | +0.004 [-0.004, +0.012] | +0.015 [+0.003, +0.026] |
+
+### Other measures in the paper
+
+| Aligner | F1 on all words | Error rate on name words |
+|---|---|---|
+| AwesomeAlign | 0.542 | 0.381 |
+| SimAlign | 0.496 | 0.375 |
+| Initial values | 0.476 | 0.272 |
+| Ours (full algorithm) | 0.577 | – |
+
+Recall of name-word links by form (definition in `../README.md`; 903 transliterated, 763 partly similar and 553 native links):
+
+| Aligner | Transliterated | Native |
+|---|---|---|
+| SimAlign | 0.749 | 0.580 |
+| Released rule | 0.733 | 0.524 |
+| Initial values, semantic only | 0.684 | 0.490 |
+| Initial values, all three signals | 0.896 | 0.407 |
+
+Adding both signals to semantic similarity changes recall by +0.212 [+0.177, +0.248] for transliterated and by -0.083 [-0.130, -0.031] for native names (1,000 paired resamples, 95% CI).

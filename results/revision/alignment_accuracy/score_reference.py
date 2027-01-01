@@ -63,7 +63,7 @@ def f1(p, r):
 
 def main():
     rows = [json.loads(l) for f in sorted(glob.glob(os.path.join(HERE, "reference_*.jsonl"))) for l in open(f, encoding="utf-8")]
-    print(f"{len(rows)} sentence pairs. LLM labels only. With the manual labels: tuning/combined_table.py.\n")
+    print(f"{len(rows)} sentence pairs. Pre-annotation only. With the manual labels: tuning/combined_table.py.\n")
     print("| Aligner | Name P | R | F1 | AER | All-word F1 | Projected span F1 |\n|---|---|---|---|---|---|---|")
     for s in rows[0]["system_links"]:
         c, sp = {"names": [0] * 5, "all": [0] * 5}, [0, 0, 0]

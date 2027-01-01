@@ -3,13 +3,13 @@
 
     python results/revision/alignment_accuracy/tuning/combined_table.py
 
-Three references: LLM labels only; the manual Telugu pairs only; and a combined reference,
-in which the manual labels replace the LLM labels where they exist. Needs numpy.
+Three references: the automatic pre-annotation only; the manual Telugu pairs only; and a combined reference,
+in which the manual labels replace the pre-annotation where they exist. Needs numpy.
 
 counts_llm_<lang>.json.gz / counts_manual_<lang>.json.gz: setting -> pair -> nine counts, (correct, predicted,
 reference) for links on all words, links on name words, and projected names. A setting is written
 "signals|weights Sem/Pho/Rom|entity bonus|phonetic override"; "paper" is the initial setting.
-The Kannada and Gujarati sheets have links only, so name spans there stay those of the LLM reference.
+The Kannada and Gujarati sheets have links only, so name spans there stay those of the pre-annotation.
 """
 import gzip, json, os, sys
 import numpy as np
@@ -94,5 +94,5 @@ def table(title, c, b, langs, pick=None):
 if __name__ == "__main__":
     table("Combined reference", {L: merge(llm[L], man[L], L) if L in MANUAL else llm[L] for L in LS},
           {L: merge(bl_llm[L], bl_man[L], L) if L in MANUAL else bl_llm[L] for L in LS}, LS)
-    pick = table("LLM labels only (Table 3 of the paper)", llm, bl_llm, LS)
+    pick = table("Pre-annotation only", llm, bl_llm, LS)
     table("Manual labels only, Telugu; parameters chosen on the other eight languages", man, bl_man, ["te"], pick)

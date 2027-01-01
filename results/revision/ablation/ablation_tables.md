@@ -1,4 +1,4 @@
-# Component ablation of Algorithm 1: signals, entity bonus, phonetic override (AI reference, not human)
+# Component ablation of Algorithm 1: signals, entity bonus, phonetic override (pre-annotated reference, before manual verification)
 
 900 pairs, nine languages. *Sem* without bonus and override is SimAlign-style matching (mutual argmax plus Itermax) on layer-8 mBERT similarity. Differences are against that row, paired bootstrap, 2,000 resamples. The setting used in the paper is the last row.
 

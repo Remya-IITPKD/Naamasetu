@@ -4,7 +4,7 @@ D=os.path.join(os.path.dirname(os.path.abspath(__file__))); C={os.path.basename(
 S=[s for s in C["as"] if s!="paper"]; M={s:np.concatenate([np.array([C[L][s][p] for p in C[L]["paper"]]) for L in LS]) for s in S}
 n=len(M[S[0]]); W=np.random.default_rng(13).multinomial(n,np.ones(n)/n,2000); f=lambda T,i:2*T[...,i]/np.maximum(T[...,i+1]+T[...,i+2],1)
 assert abs(f(M["Sem+Pho+Rom|bonus|override"].sum(0),3)-.721)<.001
-base=S[0]; o=["# Component ablation of Algorithm 1: signals, entity bonus, phonetic override (AI reference, not human)","",f"{n} pairs, nine languages. *Sem* without bonus and override is SimAlign-style matching (mutual argmax plus Itermax) on layer-8 mBERT similarity. Differences are against that row, paired bootstrap, 2,000 resamples. The setting used in the paper is the last row.","","| Signals | Bonus | Override | Name P | Name R | Name F1 | All-word F1 | Projected span F1 | Difference | 95% CI |","|---|---|---|---|---|---|---|---|---|---|"]
+base=S[0]; o=["# Component ablation of Algorithm 1: signals, entity bonus, phonetic override (pre-annotated reference, before manual verification)","",f"{n} pairs, nine languages. *Sem* without bonus and override is SimAlign-style matching (mutual argmax plus Itermax) on layer-8 mBERT similarity. Differences are against that row, paired bootstrap, 2,000 resamples. The setting used in the paper is the last row.","","| Signals | Bonus | Override | Name P | Name R | Name F1 | All-word F1 | Projected span F1 | Difference | 95% CI |","|---|---|---|---|---|---|---|---|---|---|"]
 R={}
 for s in S:
     T=M[s].sum(0); d=np.sort(f(W@M[s],6)-f(W@M[base],6)); r=dict(P=T[3]/T[4],R=T[3]/T[5],F=f(T,3),A=f(T,0),sp=f(T,6),d=f(T,6)-f(M[base].sum(0),6),lo=d[50],hi=d[1949]); R[s]={k:float(v) for k,v in r.items()}

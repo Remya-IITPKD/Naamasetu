@@ -19,7 +19,6 @@ Table numbers are those of the current paper. Files outside `results/revision/` 
 | Tables 14 and 15 | alignment examples | [`../alignment_eval/`](../alignment_eval/README.md) (`sample_<lang>.jsonl`) |
 | Table 17 | word-level F1 over three seeds | [`word_level/`](word_level/README.md) |
 | Table 18 | XLM-R trained on one corpus | [`word_level/`](word_level/README.md) (`one_corpus_heldout.jsonl`) |
-| Table 19 | NER with all of Naamapadam, mBERT and XLM-R, one run (seed 42) | [`../paper_tables.md`](../paper_tables.md) |
 
 ## Numbers of the first submission
 
@@ -28,7 +27,7 @@ Table numbers are those of the current paper. Files outside `results/revision/` 
 | Table 1 | Table 9 |
 | Tables 4 and 5 (word and entity-word coverage) | Table 2 |
 | Table 7 (average similarity of the links) | not in the paper |
-| Tables 8 and 16 (NER results) | Tables 4 and 19 |
+| Tables 8 and 16 (NER results) | Table 4 |
 | Table 15 (per-entity results) | not in the paper; three-seed values per class are described in Appendix E |
 | Appendix A (corpus statistics) | Appendix B |
 | Appendix B (alignment) | Appendix D |

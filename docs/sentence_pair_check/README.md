@@ -7,4 +7,4 @@
 | `sentence_pairs.pdf` | the form prepared for the check, with the instructions |
 | `sentence_pairs.jsonl` | the same pairs: `lang`, `no` (number in the PDF), `cosine_similarity`, `en`, `tokens`, `ner_tags` |
 
-The sentence pairs were checked manually as translations of each other. The PER, LOC and ORG labels in the form are the automatic labels of the corpus. The answers for each pair are not included.
+The pairs were checked manually for whether the two sentences have the same content. The PER, LOC and ORG labels in the form are the automatic labels of the corpus. The answers for each pair are not included.

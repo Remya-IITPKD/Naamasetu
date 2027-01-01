@@ -6,7 +6,7 @@
 Three references: the automatic pre-annotation only; the manual Telugu pairs only; and a combined reference,
 in which the manual labels replace the pre-annotation where they exist. Needs numpy.
 
-counts_llm_<lang>.json.gz / counts_manual_<lang>.json.gz: setting -> pair -> nine counts, (correct, predicted,
+counts_pre_<lang>.json.gz / counts_manual_<lang>.json.gz: setting -> pair -> nine counts, (correct, predicted,
 reference) for links on all words, links on name words, and projected names. A setting is written
 "signals|weights Sem/Pho/Rom|entity bonus|phonetic override"; "paper" is the initial setting.
 The Kannada and Gujarati sheets have links only, so name spans there stay those of the pre-annotation.
@@ -51,10 +51,10 @@ def baseline(ref, system):
     return out
 
 
-llm = {L: load(f"counts_llm_{L}.json.gz") for L in LS}
+pre = {L: load(f"counts_pre_{L}.json.gz") for L in LS}
 man = {L: load(f"counts_manual_{L}.json.gz") for L in MANUAL}
 ref = {L: jsonl(f"reference_{L}.jsonl") for L in LS}
-bl_llm = {L: {s: baseline(ref[L], s) for _, s in BASE} for L in LS}
+bl_pre = {L: {s: baseline(ref[L], s) for _, s in BASE} for L in LS}
 bl_man = {}
 for L in MANUAL:
     m = {i: {**ref[L][i], **r} for i, r in jsonl(f"manual_{L}.jsonl").items()}
@@ -92,7 +92,7 @@ def table(title, c, b, langs, pick=None):
 
 
 if __name__ == "__main__":
-    table("Combined reference", {L: merge(llm[L], man[L], L) if L in MANUAL else llm[L] for L in LS},
-          {L: merge(bl_llm[L], bl_man[L], L) if L in MANUAL else bl_llm[L] for L in LS}, LS)
-    pick = table("Pre-annotation only", llm, bl_llm, LS)
+    table("Combined reference", {L: merge(pre[L], man[L], L) if L in MANUAL else pre[L] for L in LS},
+          {L: merge(bl_pre[L], bl_man[L], L) if L in MANUAL else bl_pre[L] for L in LS}, LS)
+    pick = table("Pre-annotation only", pre, bl_pre, LS)
     table("Manual labels only, Telugu; parameters chosen on the other eight languages", man, bl_man, ["te"], pick)

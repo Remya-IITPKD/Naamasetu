@@ -19,6 +19,7 @@ Table numbers are those of the current paper. Files outside `results/revision/` 
 | Tables 14 and 15 | alignment examples | [`../alignment_eval/`](../alignment_eval/README.md) (`sample_<lang>.jsonl`) |
 | Table 17 | word-level F1 over three seeds | [`word_level/`](word_level/README.md) |
 | Table 18 | XLM-R trained on one corpus | [`word_level/`](word_level/README.md) (`one_corpus_heldout.jsonl`) |
+| Table 19 | NER with 500 and 1,000 Naamapadam sentences, mBERT and XLM-R, three seeds | [`word_level/`](word_level/README.md) (`scores.jsonl`, `kind` = `small`) |
 
 ## Numbers of the first submission
 
